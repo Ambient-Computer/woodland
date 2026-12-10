@@ -7,7 +7,7 @@ A peer-to-peer relational database for local-first apps.
 
 ## Purpose
 
-Woodland is [CRDTs for SQL](https://blog.psychollama.io/crdts-theory-and-practice/). Build apps without a server, and without your data getting stuck on one device.
+Woodland is [CRDTs for relational data](https://blog.psychollama.io/crdts-theory-and-practice/). Build apps without a server, and without your data getting stuck on one device.
 
 Local apps are fast, private, and free to run. But the moment you want sync, sharing, or a backup, you need a server. That's money, upkeep, and your data on someone else's cloud.
 
